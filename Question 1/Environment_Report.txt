@@ -1,0 +1,111 @@
+Environment Report
+Question 1 – Linux Environment Verification
+
+Name: Sarthak Madaan
+BITS-ID: 2025eb01694
+
+------------------------------------------------------------
+1. Username
+------------------------------------------------------------
+
+Command:
+whoami
+
+Output:
+vboxuser
+
+Observation:
+I used the `whoami` command to check the username of the current logged-in user. The output showed that my username is `vboxuser`.
+
+------------------------------------------------------------
+2. User Groups
+------------------------------------------------------------
+
+Command:
+groups
+
+Output:
+vboxuser adm cdrom sudo dip plugdev users lpadmin
+
+Observation:
+The `groups` command showed all the groups my user belongs to. These groups decide what permissions and access my account has in the system.
+
+------------------------------------------------------------
+3. Current Shell
+------------------------------------------------------------
+
+Command:
+echo $SHELL
+
+Output:
+/bin/bash
+
+Observation:
+This command showed the shell that I am currently using. My system is using the Bash shell (`/bin/bash`).
+
+------------------------------------------------------------
+4. Current Working Directory
+------------------------------------------------------------
+
+Command:
+pwd
+
+Output:
+/home/vboxuser/Linux-Graded-Lab
+
+Observation:
+The `pwd` command displayed my current working directory. It confirmed that I was working inside the `Linux-Graded-Lab` folder.
+
+------------------------------------------------------------
+5. Files and Directories
+------------------------------------------------------------
+
+Command:
+ls -la
+
+Output:
+Question1
+Question2
+Question3
+Question4
+Question5
+
+Observation:
+I used `ls -la` to view all the files and folders in my current directory. It also showed details like permissions, owner, and hidden files. I verified that all five question folders were created successfully.
+
+------------------------------------------------------------
+6. Network Connectivity
+------------------------------------------------------------
+
+Command:
+ping -c 4 google.com
+
+Output:
+4 packets transmitted, 4 received, 0% packet loss
+
+Observation:
+I used the `ping` command to check whether the virtual machine had internet access. All four packets were received successfully, so the network connection is working properly.
+
+------------------------------------------------------------
+Summary
+------------------------------------------------------------
+
+Username: vboxuser
+
+Groups:
+vboxuser adm cdrom sudo dip plugdev users lpadmin
+
+Current Shell:
+/bin/bash
+
+Current Working Directory:
+/home/vboxuser/Linux-Graded-Lab
+
+Network Status:
+The internet connection was working properly, and there was no packet loss during the ping test.
+
+------------------------------------------------------------
+Conclusion
+------------------------------------------------------------
+
+In this task, I verified my Linux environment by checking the user account details, shell, working directory, workspace, and network connection. All the commands worked successfully, and the system is ready for the remaining lab exercises.

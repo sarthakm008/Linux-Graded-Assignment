@@ -1,0 +1,66 @@
+Storage Assessment Report
+Question 5 – Storage Health Assessment
+
+Name: Sarthak Madaan
+BITS-ID: 2025eb01694
+
+------------------------------------------------------------
+1. Available Storage Devices
+------------------------------------------------------------
+
+Command:
+lsblk
+
+Observation:
+I used the `lsblk` command to view the available storage devices and their partitions. It helped me understand how the storage is organized in the virtual machine.
+
+------------------------------------------------------------
+2. Mounted File Systems
+------------------------------------------------------------
+
+Command:
+df -h
+
+Observation:
+The `df -h` command displayed all mounted file systems along with their total size, used space, available space, and usage percentage in a readable format.
+
+------------------------------------------------------------
+3. Inode Utilization
+------------------------------------------------------------
+
+Command:
+df -i
+
+Observation:
+This command showed the inode usage for each mounted file system. The output indicated that there are plenty of free inodes available.
+
+------------------------------------------------------------
+4. Disk Usage
+------------------------------------------------------------
+
+Command:
+du -sh .
+
+Observation:
+I used this command to check the size of my current working directory. It provided a quick summary of the space being used by the assignment folder.
+
+------------------------------------------------------------
+Storage Health
+------------------------------------------------------------
+
+The storage has sufficient free space and inode availability. No storage-related issues were observed during the assessment.
+
+------------------------------------------------------------
+Recommendations
+------------------------------------------------------------
+
+- Delete unnecessary files regularly to free up storage.
+- Monitor disk usage periodically using `df -h`.
+- Check inode usage when working with a large number of files.
+- Keep enough free disk space to maintain good system performance.
+
+------------------------------------------------------------
+Conclusion
+------------------------------------------------------------
+
+In this task, I examined the storage configuration of the Linux system by checking storage devices, mounted file systems, disk usage, and inode utilization. The system appears healthy and has enough storage resources for normal use.

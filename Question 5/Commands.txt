@@ -1,0 +1,6 @@
+cd ~/Linux-Graded-Lab
+lsblk
+df -h
+df -i
+du -sh .
+vi Storage_Assessment_Report.txt

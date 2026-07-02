@@ -1,0 +1,120 @@
+Project Workspace Report
+Question 2 – Secure Project Workspace Setup
+
+Name: Sarthak Madaan
+BITS-ID: 2025eb01694
+
+------------------------------------------------------------
+1. Creating the Workspace
+------------------------------------------------------------
+
+Command:
+mkdir ProjectWorkspace
+
+Observation:
+I created a new directory named `ProjectWorkspace` to use as the main workspace for this task.
+
+------------------------------------------------------------
+2. Creating the Directory Structure
+------------------------------------------------------------
+
+Command:
+mkdir ProjectWorkspace/Docs ProjectWorkspace/Source ProjectWorkspace/Backup
+
+Observation:
+I created three subdirectories named Docs, Source, and Backup. This helps organize project files into different sections.
+
+------------------------------------------------------------
+3. Creating a Sample File
+------------------------------------------------------------
+
+Command:
+touch ProjectWorkspace/Docs/plan.txt
+
+Observation:
+I created an empty file named `plan.txt` inside the Docs folder. This file can be used to store project documentation.
+
+------------------------------------------------------------
+4. Checking Permissions
+------------------------------------------------------------
+
+Command:
+ls -ld ProjectWorkspace
+
+Observation:
+I checked the current permissions of the workspace directory before making any changes.
+
+------------------------------------------------------------
+5. Checking Ownership
+------------------------------------------------------------
+
+Command:
+ls -ld ProjectWorkspace
+
+Observation:
+The output showed that the directory is owned by my user account (`vboxuser`) and belongs to the same group.
+
+------------------------------------------------------------
+6. Checking Umask
+------------------------------------------------------------
+
+Command:
+umask
+
+Output:
+0002
+
+Observation:
+The `umask` value on my system is `0002`. This means newly created files and directories allow write access for members of the same group, while other users do not get write permission.
+
+------------------------------------------------------------
+7. Changing Permissions
+------------------------------------------------------------
+
+Command:
+chmod 750 ProjectWorkspace
+
+Observation:
+I changed the permissions of the workspace to `750`. The owner has full access, the group has read and execute access, and others have no permissions.
+
+------------------------------------------------------------
+8. Verifying Permissions
+------------------------------------------------------------
+
+Command:
+ls -ld ProjectWorkspace
+
+Observation:
+The updated permissions confirmed that the changes were applied successfully.
+
+------------------------------------------------------------
+Permission Comparison
+------------------------------------------------------------
+
+Before:
+drwxrwxr-x
+
+After:
+drwxr-x---
+
+------------------------------------------------------------
+Ownership
+------------------------------------------------------------
+
+Owner:
+vboxuser
+
+Group:
+vboxuser
+
+------------------------------------------------------------
+How Permissions Protect Project Data
+------------------------------------------------------------
+
+Using permission 750 makes the workspace more secure. The owner can fully manage the files, group members can access them when needed, and users outside the group cannot access the directory.
+
+------------------------------------------------------------
+Conclusion
+------------------------------------------------------------
+
+In this task, I created a secure project workspace, organized it into different folders, checked the default permissions, modified them, and verified the ownership. This helps keep project files organized and protected from unauthorized access.

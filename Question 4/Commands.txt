@@ -1,0 +1,11 @@
+cd ~/Linux-Graded-Lab
+lsof
+ulimit -a
+echo "Hello Linux" > output.txt
+cat output.txt
+echo "This is the second line." >> output.txt
+cat output.txt
+ls invalidfile 2> error.txt
+cat error.txt
+ls output.txt invalidfile > alloutput.txt 2>&1
+cat alloutput.txt

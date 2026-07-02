@@ -1,0 +1,95 @@
+I/O Investigation Report
+Question 4 – File Access and I/O Investigation
+
+Name: Sarthak Madaan
+BITS-ID: 2025eb01694
+
+------------------------------------------------------------
+1. Identifying Open Files
+------------------------------------------------------------
+
+Command:
+lsof
+
+Observation:
+I used the `lsof` command to view the files that are currently open in the system. The output showed different processes and the files they are using.
+
+------------------------------------------------------------
+2. Viewing Resource Limits
+------------------------------------------------------------
+
+Command:
+ulimit -a
+
+Observation:
+The `ulimit -a` command displayed the resource limits for my user account, including the maximum number of open files, stack size, and other system limits.
+
+------------------------------------------------------------
+3. Output Redirection
+------------------------------------------------------------
+
+Command:
+echo "Hello Linux" > output.txt
+
+Observation:
+I used the `>` operator to redirect the output of the command into a file. Since the file did not exist, Linux created it automatically.
+
+------------------------------------------------------------
+4. Appending to a File
+------------------------------------------------------------
+
+Command:
+echo "This is the second line." >> output.txt
+
+Observation:
+The `>>` operator added new text to the existing file without replacing its previous contents.
+
+------------------------------------------------------------
+5. Error Redirection
+------------------------------------------------------------
+
+Command:
+ls invalidfile 2> error.txt
+
+Observation:
+I tried to list a file that does not exist. Instead of showing the error on the terminal, the error message was redirected to `error.txt`.
+
+------------------------------------------------------------
+6. Redirecting Output and Errors Together
+------------------------------------------------------------
+
+Command:
+ls output.txt invalidfile > alloutput.txt 2>&1
+
+Observation:
+This command redirected both the normal output and the error message into the same file. It is useful for saving complete command results.
+
+------------------------------------------------------------
+Open Files
+------------------------------------------------------------
+
+The `lsof` command listed multiple open files used by different running processes. It helps identify which files are currently being accessed by the operating system.
+
+------------------------------------------------------------
+File Descriptor Observations
+------------------------------------------------------------
+
+The `lsof` output included file descriptors such as standard input, standard output, standard error, and other files opened by running processes. File descriptors allow Linux processes to access files and devices.
+
+------------------------------------------------------------
+Resource Limits
+------------------------------------------------------------
+
+The `ulimit -a` command displayed the current limits for resources such as open files, memory, and stack size. These limits help prevent a single process from consuming excessive system resources.
+
+------------------------------------------------------------
+How Linux Manages File I/O
+------------------------------------------------------------
+
+Linux manages file input and output using file descriptors. It also allows input, output, and error streams to be redirected into files, making it easier to store logs, debug programs, and automate tasks.
+
+------------------------------------------------------------
+Conclusion
+------------------------------------------------------------
+
+In this task, I explored how Linux handles file access and input/output operations. I learned how to view open files, check resource limits, and use output and error redirection to manage command results efficiently.

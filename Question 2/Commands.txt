@@ -1,0 +1,10 @@
+cd ~/Linux-Graded-Lab
+mkdir ProjectWorkspace
+mkdir ProjectWorkspace/Docs ProjectWorkspace/Source ProjectWorkspace/Backup
+tree ProjectWorkspace
+touch ProjectWorkspace/Docs/plan.txt
+ls -l ProjectWorkspace/Docs
+ls -ld ProjectWorkspace
+umask
+chmod 750 ProjectWorkspace
+ls -ld ProjectWorkspace

@@ -1,0 +1,15 @@
+cd ~/Linux-Graded-Lab
+mkdir LinkExperiment
+cd LinkExperiment
+echo "Linux Lab Assignment" > original.txt
+cat original.txt
+ln original.txt hardlink.txt
+ln -s original.txt symlink.txt
+ls -li
+stat original.txt
+stat hardlink.txt
+stat symlink.txt
+rm original.txt
+ls -l
+cat hardlink.txt
+cat symlink.txt
